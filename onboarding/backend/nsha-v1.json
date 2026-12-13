@@ -1,0 +1,615 @@
+{
+  "cognitiveSymptoms": {
+    "options": [
+      "Anxiety",
+      "Brain Fog",
+      "Depression",
+      "Emotional Numbness",
+      "Intrusive Thoughts",
+      "Memory Problems",
+      "Mood Swings",
+      "Overthinking",
+      "Speech Issues"
+    ],
+    "multi": true,
+    "group": "symptoms"
+  },
+  "physicalSymptoms": {
+    "options": [
+      "Blurry Vision",
+      "Burning Sensations",
+      "Cold Extremities",
+      "Chronic Pain",
+      "Digestive Problems (IBS)",
+      "Dizziness",
+      "Enlarged Lymph Nodes",
+      "Fatigue",
+      "Food Sensitivities",
+      "Headaches",
+      "Heart Palpitations",
+      "Hormonal Fluctuations",
+      "POTS",
+      "Insomnia",
+      "Joint Pain",
+      "Lightheadedness",
+      "Muscle Weakness",
+      "Nausea",
+      "Shortness of Breath",
+      "Sore Throat",
+      "Tachycardia",
+      "Temperature Dysregulation (feeling hot or cold easily)",
+      "Tinnitus (ringing in ears)",
+      "Tingling or Numbness",
+      "Tremors/Internal Vibrations",
+      "Noise Sensitivity",
+      "Light Sensitivity"
+    ],
+    "multi": true,
+    "group": "symptoms"
+  },
+  "cognitiveCapacity1": {
+    "sourceId": 1,
+    "shortTitle": "looking at screens",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "optionValues": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "group": "cognitiveCapabilities"
+  },
+  "cognitiveCapacity2": {
+    "sourceId": 2,
+    "shortTitle": "in-persons conversations",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "optionValues": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "group": "cognitiveCapabilities"
+  },
+  "cognitiveCapacity3": {
+    "sourceId": 3,
+    "shortTitle": "phone/zoom conversations",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "optionValues": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "group": "cognitiveCapabilities"
+  },
+  "cognitiveCapacity4": {
+    "sourceId": 4,
+    "shortTitle": "thinking capacity",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "optionValues": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "group": "cognitiveCapabilities"
+  },
+  "cognitiveCapacity5": {
+    "sourceId": 5,
+    "shortTitle": "reading capacity",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "optionValues": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "group": "cognitiveCapabilities"
+  },
+  "cognitiveCapacity6": {
+    "sourceId": 6,
+    "shortTitle": "writing capacity",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "optionValues": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "group": "cognitiveCapabilities"
+  },
+  "cognitiveCapacity7": {
+    "sourceId": 7,
+    "shortTitle": "memory",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "optionValues": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "group": "cognitiveCapabilities"
+  },
+  "physicalCapacity1": {
+    "sourceId": 1,
+    "shortTitle": "moving within house",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "optionValues": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "group": "physicalCapabilities"
+  },
+  "physicalCapacity2": {
+    "sourceId": 2,
+    "shortTitle": "standing",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "optionValues": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "group": "physicalCapabilities"
+  },
+  "physicalCapacity3": {
+    "sourceId": 3,
+    "shortTitle": "simple chores",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "optionValues": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "group": "physicalCapabilities"
+  },
+  "physicalCapacity4": {
+    "sourceId": 4,
+    "shortTitle": "outdoor walking",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "optionValues": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "group": "physicalCapabilities"
+  },
+  "physicalCapacity5": {
+    "sourceId": 5,
+    "shortTitle": "showering",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "optionValues": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "group": "physicalCapabilities"
+  },
+  "physicalCapacity6": {
+    "sourceId": 6,
+    "shortTitle": "driving",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "optionValues": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "group": "physicalCapabilities"
+  },
+  "physicalCapacity7": {
+    "sourceId": 7,
+    "shortTitle": "food tolerance",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "optionValues": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "group": "physicalCapabilities"
+  },
+  "activityLevel": {
+    "options": [
+      "Bedbound: most of the day spent in the bed",
+      "Couch bound: most of the day spent sitting down",
+      "Housebound: most of the day spent within the house",
+      "Can Leave the House: walk outside LESS than 4 times per week",
+      "Semi-Functional: walk outside MORE than 4 times per week",
+      "Functional: few to no limitations"
+    ],
+    "optionValues": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "group": "activityLevel"
+  },
+  "physicalPattern1": {
+    "sourceId": 1,
+    "options": [
+      "Very Unlikely",
+      "Unlikely",
+      "Neutral",
+      "Likely",
+      "Very Likely"
+    ],
+    "optionValues": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "group": "polarizationPhysical"
+  },
+  "physicalPattern2": {
+    "sourceId": 2,
+    "options": [
+      "Very Unlikely",
+      "Unlikely",
+      "Neutral",
+      "Likely",
+      "Very Likely"
+    ],
+    "optionValues": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "group": "polarizationPhysical"
+  },
+  "physicalPattern3": {
+    "sourceId": 3,
+    "options": [
+      "I pull back well before things become overwhelming.",
+      "I tend to pull back slightly before things become overwhelming.",
+      "I'm neutral - I pull back when things are slightly overwhelming.",
+      "I usually wait until things become very overwhelming before pulling back.",
+      "I always wait until things are completely overwhelming before pulling back."
+    ],
+    "optionValues": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "group": "polarizationPhysical"
+  },
+  "physicalPattern4": {
+    "sourceId": 4,
+    "options": [
+      "I push through - I keep going even when symptoms are strong",
+      "I push through most of the time - I usually keep going unless symptoms are quite severe",
+      "I try to find a middle ground - I rest when symptoms are moderate and expand when they ease a little",
+      "I tend to rest - I usually wait until I feel noticeably better before doing more",
+      "I rest completely - I stop everything and wait until I feel totally symptom-free"
+    ],
+    "optionValues": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "group": "polarizationPhysical"
+  },
+  "cognitivePattern1": {
+    "sourceId": 1,
+    "options": [
+      "I make quick impulsive decisions without thinking of future outcomes at all",
+      "I rarely or never overthink or overanalyze",
+      "I constantly overthink and have difficulty letting things go"
+    ],
+    "optionValues": [
+      1,
+      3,
+      5
+    ],
+    "group": "polarizationMental"
+  },
+  "cognitivePattern2": {
+    "sourceId": 2,
+    "options": [
+      "Rarely or Never",
+      "Occasionally",
+      "Sometimes",
+      "Often",
+      "Very Often or Always"
+    ],
+    "optionValues": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "group": "polarizationMental"
+  },
+  "cognitivePattern3": {
+    "sourceId": 3,
+    "options": [
+      "Rarely or Never",
+      "Occasionally",
+      "Sometimes",
+      "Often",
+      "Very Often or Always"
+    ],
+    "optionValues": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "group": "polarizationMental"
+  },
+  "emotionalPattern1": {
+    "sourceId": 1,
+    "options": [
+      "Not at all emotionally intense",
+      "Slightly emotionally intense",
+      "Moderately emotionally intense",
+      "Quite emotionally intense",
+      "Very emotionally intense"
+    ],
+    "optionValues": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "group": "polarizationEmotional"
+  },
+  "emotionalPattern2": {
+    "sourceId": 2,
+    "options": [
+      "None",
+      "A Few",
+      "Some",
+      "Several",
+      "Many"
+    ],
+    "optionValues": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "group": "polarizationEmotional"
+  },
+  "emotionalPattern3": {
+    "sourceId": 3,
+    "options": [
+      "Very Negative",
+      "Slightly Negative",
+      "Neutral",
+      "Slightly Positive",
+      "Very Positive",
+      "Excessively Positive"
+    ],
+    "optionValues": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "group": "polarizationEmotional"
+  },
+  "emotionalPattern4": {
+    "sourceId": 4,
+    "options": [
+      "Excessively Negative",
+      "Very Negative",
+      "Slightly Negative",
+      "Neutral",
+      "Slightly Positive",
+      "Very Positive"
+    ],
+    "optionValues": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "group": "polarizationEmotional"
+  },
+  "emotionalPattern5": {
+    "sourceId": 5,
+    "options": [
+      "Not at all",
+      "Slightly",
+      "Moderately",
+      "Quite a Bit",
+      "Very Much"
+    ],
+    "optionValues": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "group": "polarizationEmotional"
+  },
+  "emotionalPattern6": {
+    "sourceId": 6,
+    "options": [
+      "Rarely or Never",
+      "Occasionally",
+      "Sometimes",
+      "Often",
+      "Very Often or Always"
+    ],
+    "optionValues": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "group": "polarizationEmotional"
+  },
+  "helpInRecovery": {
+    "options": [
+      "Knowing when to pull back",
+      "Reducing flare-ups",
+      "Understanding recovery",
+      "Knowing when to increase activity"
+    ],
+    "group": "helpInRecovery"
+  },
+  "personalWin": {
+    "options": [
+      "Getting back to work",
+      "Getting fit, active, and exercising",
+      "Traveling and adventuring",
+      "Enjoying quality time with loved ones"
+    ],
+    "group": "personalWin"
+  }
+}

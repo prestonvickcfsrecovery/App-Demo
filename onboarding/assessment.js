@@ -17,7 +17,10 @@ function currentPatternAnswer(id, value) {
   const questions = assessmentSections.flatMap(section =>
     section.questions.map(question => ({...question, category: section.category}))
   );
-  const connected = false;
+  const connected = location.protocol === 'http:' &&
+    location.hostname === '127.0.0.1' &&
+    document.querySelector('meta[name="assessment-backend"]')?.content === version &&
+    routes.includes(renderedProgram);
   const standaloneProgram = routes.includes(requested) ? requested : platinum;
   const programContext = connected ? renderedProgram : standaloneProgram;
 
